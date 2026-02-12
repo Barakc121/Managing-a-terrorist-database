@@ -8,15 +8,16 @@ import Search from './component/search/search'
 function App() {
   const [terrorists, setTerrorists] = useState(data)
 
-  
- console.log(terrorists)
+  const [value, setValue] = useState("");
+ console.log(value)
+
 
   return (
     <>
     <h1>Theeat Actor Database</h1>
-    <Header />
-    <Terrorists terrorists={terrorists}/>
-    <Search name={name}/>
+    <Header  setValue={setValue}/>
+    <Terrorists  terrorists={terrorists}/>
+    <Search  filter={value}/>
 
 
 

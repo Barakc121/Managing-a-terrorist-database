@@ -2,6 +2,8 @@
     padding: 0;
     margin: 0;
     box-sizing: border-box;
+            background-color: rgb(206, 181, 148);
+
 }
 
 
@@ -10,6 +12,8 @@
     color: antiquewhite;
     padding: 5px;
     border: 1.5px solid black;
+        background-color: rgb(206, 181, 148);
+
 }
 
 .parter1 {

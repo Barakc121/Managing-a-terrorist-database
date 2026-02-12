@@ -1,6 +1,13 @@
-import "./data";
 
-function Terrorists({ terrorists }) {
+
+function Terrorists({ terrorists, value }) {
+
+      //   {terrorists.filter((e) => {
+      //   if (value === e.terrorists.name) {
+      //   }
+      //   console.log(value+'terrosit')
+      // })}
+      
   return (
     <table>
       <tr>
@@ -13,7 +20,10 @@ function Terrorists({ terrorists }) {
       </tr>
       {terrorists.map((e) => (
         <tr>
-          <th><img src={e.imageUrl} alt="" />{e.name}</th>
+          <th>
+            <img src={e.imageUrl} alt="" />
+            {e.name}
+          </th>
           {/* <th>{e.name}</th> */}
           <th>{e.organization}</th>
           <th>{e.attacksCount}</th>
@@ -21,6 +31,7 @@ function Terrorists({ terrorists }) {
           <th>{e.relationToIsraelSummary}</th>
         </tr>
       ))}
+
     </table>
   );
 }
