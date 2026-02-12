@@ -1,0 +1,59 @@
+* {
+    border: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.table-qontainer {
+    border: 1px solid black;
+    /* width: 100%; */
+    
+
+
+}
+
+.table {
+
+    /* border: 1px solid black; */
+    background-color: antiquewhite;
+    display: grid;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.part1{
+    border: 1px solid black;
+    /* width: 150%; */
+    background-color: brown;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* .status{
+        border: 1px solid black;
+    width: 100%;
+    background-color: brown;
+    padding: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+} */
+
+
+table {
+    border: 2px solid forestgreen;
+    width: 100%;
+    height: 200px;
+}
+
+th {
+    border-bottom: 1px solid black;
+}
+
+td {
+    text-align: center;
+}
